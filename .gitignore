@@ -1,0 +1,36 @@
+# 依赖目录
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+
+# 数据库文件
+*.db
+*.db-journal
+dev.db
+dev.db-journal
+
+# 环境变量文件（含敏感信息）
+.env
+.env.local
+.env.*.local
+
+# 操作系统生成的文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE 配置（如果你不想上传 .idea 文件夹）
+.idea/
+*.iml
+.vscode/
+
+# 日志文件
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# 构建输出（如有）
+dist/
+build/
+*.tsbuildinfo

@@ -1,0 +1,29 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Content {
+  id          String   @id @default(uuid())
+  rawMarkdown String   @map("raw_markdown")
+  createdAt   DateTime @default(now()) @map("created_at")
+  updatedAt   DateTime @updatedAt @map("updated_at")
+  publishLogs PublishLog[]
+}
+
+model PublishLog {
+  id          String   @id @default(uuid())
+  contentId   String   @map("content_id")
+  platform    String
+  adaptedHtml String?  @map("adapted_html")
+  platformPostId String? @map("platform_post_id")
+  status      String
+  isSimulate  Boolean  @default(false) @map("is_simulate")
+  errorMsg    String?  @map("error_msg")
+  publishedAt DateTime @default(now()) @map("published_at")
+  content     Content  @relation(fields: [contentId], references: [id])
+}

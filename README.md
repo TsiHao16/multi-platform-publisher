@@ -47,3 +47,4 @@ cd frontend
 npm install
 npm run dev
 # 前端运行在 http://localhost:5173
+> 本项目持续更新中，欢迎 star ✨

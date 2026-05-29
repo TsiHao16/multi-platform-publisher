@@ -44,3 +44,6 @@ cd frontend
 npm install
 npm run dev
 # 前端运行在 http://localhost:5173
+
+## 🎬 演示视频
+[点击观看演示视频](https://www.bilibili.com/video/BV1gdVh6VErA/?spm_id_from=333.1387.upload.video_card.click&vd_source=8f6fbe9fc614aa2c4fd0c7be8107e436)

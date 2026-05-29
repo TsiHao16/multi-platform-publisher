@@ -28,22 +28,4 @@
 - Node.js 18.x 或更高
 - npm 9.x 或更高
 
-### 安装与运行
 
-```bash
-# 克隆仓库
-git clone https://github.com/TsiHao16/multi-platform-publisher.git
-cd multi-platform-publisher
-
-# 后端安装与启动
-cd backend
-npm install
-npx prisma migrate dev --name init
-npm run dev
-# 后端运行在 http://localhost:3001
-
-# 前端安装与启动（新终端）
-cd frontend
-npm install
-npm run dev
-# 前端运行在 http://localhost:5173
